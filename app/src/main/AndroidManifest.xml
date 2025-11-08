@@ -18,9 +18,11 @@
         </activity>
 
         <activity android:name=".AlphabetGameActivity" />
+
         <activity android:name=".ThemeSelectionActivity" />
         <activity android:name=".FruitsGameActivity" />
         <activity android:name=".ColorsGameActivity" />
+
 
 
     </application>
